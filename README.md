@@ -255,6 +255,16 @@ Add screenshots of:
 
 ---
 
+## Environment Variables
+
+Create a `.env` file inside the `backend` folder and add:
+
+```env
+GROQ_API_KEY=your_groq_api_key
+```
+
+Then install the dependencies and run the backend.
+
 # Author
 
 **Anushka Pujari**
