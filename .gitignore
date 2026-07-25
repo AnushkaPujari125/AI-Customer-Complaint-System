@@ -1,0 +1,17 @@
+# Ignore environment files
+.env
+**/.env
+
+# Node modules
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Build folders
+dist/
+build/
+
+# VS Code settings
+.vscode/

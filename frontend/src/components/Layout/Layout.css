@@ -1,0 +1,38 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Inter',sans-serif;
+    background:#f5f7fb;
+}
+
+.layoutContainer{
+    width:100%;
+    min-height:100vh;
+
+    display:grid;
+    grid-template-columns:2fr 1fr;
+
+    gap:20px;
+
+    padding:20px;
+}
+
+.leftSection{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.rightSection{
+    background:white;
+    border-radius:12px;
+    padding:20px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
